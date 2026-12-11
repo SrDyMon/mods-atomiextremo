@@ -1,261 +1,480 @@
 {
   "minecraft": "1.21.1",
-  "fabricLoader": "latest",
   "files": [
     {
-      "path": "mods/Almanac-1.21.1-2-fabric-1.5.2.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/Almanac-1.21.1-2-fabric-1.5.2.jar",
-      "sha256": "fe375dc91dc9d10071090b989f7296dbddc968feb7bb24cf3b92ef2aed217d93"
+      "path": "mods/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
+      "sha256": "b15a36e5849e33516c422102903625667dea6f7f13713a674b6cee3bbb69c725"
     },
     {
-      "path": "mods/animated-doors-1.21.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/animated-doors-1.21.jar",
-      "sha256": "7a242eb51955e49f3b08fe8d2d42b51243d9d6ee64d914287fa04a0171984166"
+      "path": "mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+      "sha256": "5f3c8d752c2e0464eca8c9527d8ffe498129fd37a2fe86a266b64c98371763b1"
     },
     {
-      "path": "mods/another_furniture-fabric-4.0.2.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/another_furniture-fabric-4.0.2.jar",
-      "sha256": "3f0e6c276dde5cd6390e9c14bc4c283e4043f25d812c1f5ecc36b7b2f61642b5"
+      "path": "mods/Chunky-NeoForge-1.4.23.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/Chunky-NeoForge-1.4.23.jar",
+      "sha256": "d72f235cf1f56f2c374f52c00bdda5034524b28142305a84cfc123a3f92ad274"
     },
     {
-      "path": "mods/AsyncParticles-3.4.0-beta.1+1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/AsyncParticles-3.4.0-beta.1%2B1.21.1.jar",
-      "sha256": "a5827c73af46e9212f814fd10c230e87b95bbcc254c80a92a1a2e73aa4789085"
+      "path": "mods/CreateDragonsPlus-1.11.9.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/CreateDragonsPlus-1.11.9.jar",
+      "sha256": "37f05a6775bbe811fe8c2833fa6289a1c704d0b25bdd5f239d343a5c6f62ed8a"
     },
     {
-      "path": "mods/AtomiExtremo-1.0.0.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/AtomiExtremo-1.0.0.jar",
-      "sha256": "041113989687f7961adad89acb171ac5ea4dd67cc76726bd225f0e07d875a02a"
+      "path": "mods/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+      "sha256": "86735c7895658d6cdfb39495551fcea2255e620618af4a1fe04d8f2383d55d2e"
     },
     {
-      "path": "mods/BetterF3-11.0.3-Fabric-1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/BetterF3-11.0.3-Fabric-1.21.1.jar",
-      "sha256": "e0e4bb25fbe23b16b7574474ee9fde5cdc9757d05885bc43978f4ea5e8e258ad"
+      "path": "mods/CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
+      "sha256": "ed83bea2826667fca80a6a8067f89fe7b97eb8b3213bbcb7f0f4e6a6898c0bc9"
     },
     {
-      "path": "mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
-      "sha256": "f9ec9dc6508b20d32a3c770ecc77641e8f87c98e298d58e2757a6ef14abbb457"
+      "path": "mods/Ecologics-NeoForge-1.21.1-2.3.12.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/Ecologics-NeoForge-1.21.1-2.3.12.jar",
+      "sha256": "abf200cc7a3e6c5583845b7f69f12a9b22127b52aadd8a71848b22acbfa40340"
     },
     {
-      "path": "mods/c2me-fabric-mc1.21.1-0.3.0+alpha.0.362.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/c2me-fabric-mc1.21.1-0.3.0%2Balpha.0.362.jar",
-      "sha256": "e1f47def8294fbbd75270e17cbc1bfcfed295049c7daca3d52dd73af2749b296"
+      "path": "mods/FTBQuestsOptimizer-neoforge-3.2.0-1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/FTBQuestsOptimizer-neoforge-3.2.0-1.21.1.jar",
+      "sha256": "db758ec0b563f2956f5e959725e0f1c18a1df63d562f786e116350c3cf10cefa"
     },
     {
-      "path": "mods/chat_heads-0.15.7-fabric-1.21.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/chat_heads-0.15.7-fabric-1.21.jar",
-      "sha256": "9ac63ac359ed20b416e6d4bd0d7b314a5688470232de1a30c894418cd0b3b788"
+      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
     },
     {
-      "path": "mods/chatanimation-fabric-1.3.4+mc1.21.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/chatanimation-fabric-1.3.4%2Bmc1.21.jar",
-      "sha256": "e1d173b77d2f263f0962fb124be43308c05e92846cc161f5b6a3befe2312928b"
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
+      "sha256": "1fffe12e3e8343ef52d306ee29f7d6f6724d47a185a375c4a3c75aab3894c68d"
     },
     {
-      "path": "mods/cinecam-1.0.0.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/cinecam-1.0.0.jar",
-      "sha256": "d0b1bec0154f1a04714e5dede6e4a07f321868c90f87d32a8bd924360080cb04"
+      "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "sha256": "59d2a3fb3d6877e43018fd6a2b199d526074a864276a5f49091409a1cdc62fae"
     },
     {
-      "path": "mods/cloth-config-15.0.140-fabric.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/cloth-config-15.0.140-fabric.jar",
-      "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f"
+      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702"
     },
     {
-      "path": "mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
-      "sha256": "49e406cb2872e24a2d2dbe461b93f0c8fbee1748d14c2a941e54f785e3a1e1a7"
+      "path": "mods/Incendium_1.21.x_v5.4.4.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/Incendium_1.21.x_v5.4.4.jar",
+      "sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4"
     },
     {
-      "path": "mods/copperagebackport-fabric-1.21.1-0.1.5.1-pre.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/copperagebackport-fabric-1.21.1-0.1.5.1-pre.jar",
-      "sha256": "3fc87334b95f673d70e14ca3019694f819716206329b80cb048cb7e5538dd262"
+      "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810"
     },
     {
-      "path": "mods/enhancedblockentities-0.10.2+1.21.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/enhancedblockentities-0.10.2%2B1.21.jar",
-      "sha256": "61396ddd5990ae8177165492067c4b02e2ebacbd7be3e97eb37a46aae13c9679"
+      "path": "mods/L_Ender.s.Cataclysm.1.21.1-3.33.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/L_Ender.s.Cataclysm.1.21.1-3.33.jar",
+      "sha256": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875"
     },
     {
-      "path": "mods/entityculling-fabric-1.9.5-mc1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/entityculling-fabric-1.9.5-mc1.21.1.jar",
-      "sha256": "93d31151ffab504a7d7568ad7d6df6607ed5fa3d183afc961ead9d2d4c7accb8"
+      "path": "mods/Nullscape_1.21.x_v1.2.14.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/Nullscape_1.21.x_v1.2.14.jar",
+      "sha256": "8749c6fdda659335e50116c18e012cdf8699b3789859c82559af2c6f425c93ae"
     },
     {
-      "path": "mods/explosive-enhancement-1.3.2-1.21-1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/explosive-enhancement-1.3.2-1.21-1.21.1.jar",
-      "sha256": "65467fdb249a6c87150cdc90ffd6bda3e06ee5a68aef0bdf004ddea920207eb1"
+      "path": "mods/Paraglider-neoforge-21.1.5.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/Paraglider-neoforge-21.1.5.jar",
+      "sha256": "2f084b728383d9de7e9c652c3a92cad086e0b38f131b61f8900d25ba18734e44"
     },
     {
-      "path": "mods/fabric-api-0.116.8+1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/fabric-api-0.116.8%2B1.21.1.jar",
-      "sha256": "78bae319e7fdc531e94ad3d885f2f35613fc126645a1cbb49e8456b90835491b"
+      "path": "mods/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+      "sha256": "1699b7e1767b6b41a1e7a40241c67de0d82432d3052a70e8d8f3ee3d3f9568fa"
     },
     {
-      "path": "mods/fabric-language-kotlin-1.14.1+kotlin.2.4.20.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/fabric-language-kotlin-1.14.1%2Bkotlin.2.4.20.jar",
-      "sha256": "620c2709be2a262b837cf976f6f85f6eda80a56af2ba4242e0bdc83a60fee7a5"
+      "path": "mods/TF_Lost_Blocks-1.21.1-1.5.0.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/TF_Lost_Blocks-1.21.1-1.5.0.jar",
+      "sha256": "5979798eca9fcac09290b2c2eb92ea779f876416877069a967a469d77d40d920"
     },
     {
-      "path": "mods/fastquit-3.0.0+1.20.6.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/fastquit-3.0.0%2B1.20.6.jar",
-      "sha256": "313369c36d3f63d42c01851eaba903f726b5f81a08b432aa6ec8590658625c74"
+      "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "sha256": "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9"
     },
     {
-      "path": "mods/ferritecore-7.0.3-fabric.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/ferritecore-7.0.3-fabric.jar",
-      "sha256": "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2"
+      "path": "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "sha256": "d38bd304897731b42f6c013cdc07e082e74411e80c74aabcee385251beb3b546"
     },
     {
-      "path": "mods/fpsdisplay-4.2.1+1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/fpsdisplay-4.2.1%2B1.21.1.jar",
-      "sha256": "41d1173d5c44dd92c27ebff185951fde79870bdc1540c189aa4f58969fa081af"
+      "path": "mods/WI-Zoom-1.6-MC1.21.1-NeoForge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/WI-Zoom-1.6-MC1.21.1-NeoForge.jar",
+      "sha256": "e603af2004d71bcb0b42e339c9297fd164219c608c02d32d76a1ac5988473d5f"
     },
     {
-      "path": "mods/ImmediatelyFast-Fabric-1.6.10+1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/ImmediatelyFast-Fabric-1.6.10%2B1.21.1.jar",
-      "sha256": "211a6784185e9a5e7f631c38de35c580a8b88b2f30eb6850216497bbaefc7cf9"
+      "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "sha256": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56"
     },
     {
-      "path": "mods/immersive_furniture-fabric-0.3.3+1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/immersive_furniture-fabric-0.3.3%2B1.21.1.jar",
-      "sha256": "ae177a8fcd8749004072170b999d6c4bb35146eebbe5b7c13f95eb43972f1b83"
+      "path": "mods/neoforge.ctov-1.21.1-3.6.4.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/neoforge.ctov-1.21.1-3.6.4.jar",
+      "sha256": "b06df0653db66fb697e0a6a0752c58964c8a873008c57cc96f06e30a1045229f"
     },
     {
-      "path": "mods/immersive-hotbar-1.1.2-1.21-1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/immersive-hotbar-1.1.2-1.21-1.21.1.jar",
-      "sha256": "be5e97fbd9074c0f6dfa31b563940fc9e6e111bfe2d2d47ae90298e57369e3ef"
+      "path": "mods/aether-1.21.1-1.5.10-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/aether-1.21.1-1.5.10-neoforge.jar",
+      "sha256": "a999a9265eb550a46a0f8eedfee7c3c75371d7f6cf34b7c09ff800e48633e9f8"
     },
     {
-      "path": "mods/iris-fabric-1.8.8+mc1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/iris-fabric-1.8.8%2Bmc1.21.1.jar",
-      "sha256": "b5ad39a6cb113ca0a1765f06689f9f4b29ccd0c81247de90b06c42f5da1092f5"
+      "path": "mods/architectury-13.0.12-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/architectury-13.0.12-neoforge.jar",
+      "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0"
     },
     {
-      "path": "mods/Ixeris-3.8.6+1.21.1-fabric.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/Ixeris-3.8.6%2B1.21.1-fabric.jar",
-      "sha256": "e697edc0d1bf565d34efce7c55a5518b2a6d44af60311cdd13434286aa626c35"
+      "path": "mods/ars_nouveau-1.21.1-5.14.0.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/ars_nouveau-1.21.1-5.14.0.jar",
+      "sha256": "24cb2ec429f830428fb7d133c6240605431d3ea6dfa0a0e5dc513a0f52b22092"
     },
     {
-      "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/lambdynamiclights-4.8.11%2B1.21.1.jar",
-      "sha256": "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763"
+      "path": "mods/balm-neoforge-1.21.1-21.0.68.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/balm-neoforge-1.21.1-21.0.68.jar",
+      "sha256": "41aec12fadabbde86c6cad44b69996d6b23e1b8ac3a64ae64e4affeac82f18c5"
     },
     {
-      "path": "mods/letmedespawn-1.21.x-fabric-1.5.0.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/letmedespawn-1.21.x-fabric-1.5.0.jar",
-      "sha256": "abeac43f78a915cfa0c855fa945f07601a1509064079c4c8640c7105ba6ac554"
+      "path": "mods/better-party-neoforge-1.21.1-1.2.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/better-party-neoforge-1.21.1-1.2.1.jar",
+      "sha256": "97439c4b523b72143e68c28c4d5fe8f86e238432110fa27cb973c36727a4b35f"
     },
     {
-      "path": "mods/libIPN-fabric-1.21.1-6.6.3.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/libIPN-fabric-1.21.1-6.6.3.jar",
-      "sha256": "e26e788c5c3542353c0c45fba231e9208a01b182d890815c22df40a1946b903e"
+      "path": "mods/better_party_ftb_teams-neoforge-1.21.1-1.0.2.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/better_party_ftb_teams-neoforge-1.21.1-1.0.2.jar",
+      "sha256": "fffca11a3e7f82c1b84dc7a649e96a7c78060d9d4a8a3621b96631948286b514"
     },
     {
-      "path": "mods/lithium-fabric-0.15.2+mc1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/lithium-fabric-0.15.2%2Bmc1.21.1.jar",
-      "sha256": "537bc45224e81dd1cbae25c1a972f14dac2456f0f8725ced3ca88ae41d0156d3"
+      "path": "mods/camera-neoforge-1.21.1-1.0.22.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/camera-neoforge-1.21.1-1.0.22.jar",
+      "sha256": "9df29ae6f40e1aa9a7abdb9811403b3c00045fa7a5c59eba34f476d4b5d99499"
     },
     {
-      "path": "mods/mezz_config-1.21.1-fabric-0.6.8.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/mezz_config-1.21.1-fabric-0.6.8.jar",
-      "sha256": "0e44170bf8c04c9e690668be98ef4bffd640b8698f275852911bec7d59eb0574"
+      "path": "mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
+      "sha256": "d4f9576b6593db9486a89d35c1d84c31ee89141d99dbae2aa470350ab53c4e09"
     },
     {
-      "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/modernfix-fabric-5.25.1%2Bmc1.21.1.jar",
-      "sha256": "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c"
+      "path": "mods/comforts-neoforge-9.0.5+1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/comforts-neoforge-9.0.5%2B1.21.1.jar",
+      "sha256": "6b0fd35a1349107e08a45539adbde9683bb203febc43a3305f6fc4ac73e59615"
     },
     {
-      "path": "mods/modmenu-11.0.3.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/modmenu-11.0.3.jar",
-      "sha256": "a45a12807a29f0e5b23b87cd380fd6fe8589ffe4a665cadce234168a4dabe428"
+      "path": "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar",
+      "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759"
     },
     {
-      "path": "mods/moreculling-fabric-1.21.1-1.0.6.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/moreculling-fabric-1.21.1-1.0.6.jar",
-      "sha256": "b7cf4b2d005682b2e1999c0a6fae868b1ddf941aa08efb0ef79baa71acf8bb3a"
+      "path": "mods/create-1.21.1-6.0.10.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/create-1.21.1-6.0.10.jar",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
     },
     {
-      "path": "mods/noxesium-2.3.3.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/noxesium-2.3.3.jar",
-      "sha256": "62e9407835ecf86b462eba23e9701d919978459d0ff576bd7116fd8a1d3b72e2"
+      "path": "mods/create-enchantment-industry-2.4.2.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/create-enchantment-industry-2.4.2.jar",
+      "sha256": "81f192bb53888e01f87a82eaac2f261c93715f2221dbcf5d8a8d414f912f75ef"
     },
     {
-      "path": "mods/opmodels-1.3.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/opmodels-1.3.1.jar",
-      "sha256": "4706d8fa29b6ed51cfe20c7ed6136b546351b8e868d484b96d2557cb3710dae0"
+      "path": "mods/create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/create-new-age-1.2.0%2Bneoforge-mc1.21.1.jar",
+      "sha256": "a217ea21ccc8364e99d86777e519436bc7c94516df9737ad0103047e48a44717"
     },
     {
-      "path": "mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
-      "sha256": "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f"
+      "path": "mods/create_connected-1.3.4-mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/create_connected-1.3.4-mc1.21.1.jar",
+      "sha256": "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe"
     },
     {
-      "path": "mods/placeholder-api-2.4.2+1.21.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/placeholder-api-2.4.2%2B1.21.jar",
-      "sha256": "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443"
+      "path": "mods/createaddition-1.7.2.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/createaddition-1.7.2.jar",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
     },
     {
-      "path": "mods/plasmovoice-fabric-1.21.1-2.1.17.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/plasmovoice-fabric-1.21.1-2.1.17.jar",
-      "sha256": "46e1a4ae51786457712991ba05bf573e2d11331aeadb63b7d108839def022a2b"
+      "path": "mods/createbigcannons-5.11.7+mc.1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/createbigcannons-5.11.7%2Bmc.1.21.1.jar",
+      "sha256": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
     },
     {
-      "path": "mods/reeses-sodium-options-fabric-1.8.3+mc1.21.4.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/reeses-sodium-options-fabric-1.8.3%2Bmc1.21.4.jar",
-      "sha256": "b42fc0424050f076c8e1f77b7549e48ec6e07605fbf868ed5d0ef47848665dd2"
+      "path": "mods/createdeco-2.1.3.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/createdeco-2.1.3.jar",
+      "sha256": "edacf1ad0bd6b9f1667d711650dc0cde604356d91caca7ca1ec428c2f9400c6e"
     },
     {
-      "path": "mods/ScalableLux-0.1.0.1+fabric.d0d58ab-all.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/ScalableLux-0.1.0.1%2Bfabric.d0d58ab-all.jar",
-      "sha256": "f32ed8d825c7af90b14ab9f7bbe1293818bcf411fea104ae20d18ecde30f8387"
+      "path": "mods/createdieselgenerators-1.21.1-1.3.16.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/createdieselgenerators-1.21.1-1.3.16.jar",
+      "sha256": "e04eba6ea9b959f0e8fdfe2aeceafd445ccd777a0a0e5aacd011123d49cdffcd"
     },
     {
-      "path": "mods/simpleanim-1.0.0.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/simpleanim-1.0.0.jar",
-      "sha256": "06508dd169e078c1eab4560245f51c9289a16efe5935e976692b1e61c8359b70"
+      "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/curios-neoforge-9.6.1%2B1.21.1.jar",
+      "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b"
     },
     {
-      "path": "mods/skinlayers3d-fabric-1.11.3-mc1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/skinlayers3d-fabric-1.11.3-mc1.21.1.jar",
-      "sha256": "f22d1ad04cfa0f7fa686bda88637bbc8f41421acb28af9f3c6b38a42559016f2"
+      "path": "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "sha256": "eee3f51222b0bcc714def002ff089ac9e131d3cae4575b542fd0a7dd101fe0af"
     },
     {
-      "path": "mods/sodium-extra-fabric-0.6.0+mc1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/sodium-extra-fabric-0.6.0%2Bmc1.21.1.jar",
-      "sha256": "1a7434e444c851d82efbe3d5a8fd2dbb142e9bdf0012d7c6a0e4741c641b1a2d"
+      "path": "mods/dungeons-and-taverns-v4.4.4.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/dungeons-and-taverns-v4.4.4.jar",
+      "sha256": "1db28e89e0cb76aebe9e40955d1866e8ac1779575d15c2a1e250ac804a762d05"
     },
     {
-      "path": "mods/sodium-fabric-0.6.13+mc1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/sodium-fabric-0.6.13%2Bmc1.21.1.jar",
-      "sha256": "e04599514d88e41765f710eeba59e3814909833396bc11b977f48fc2e7e50353"
+      "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
+      "sha256": "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c"
     },
     {
-      "path": "mods/vanillin-fabric-1.21.1-1.1.3.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/vanillin-fabric-1.21.1-1.1.3.jar",
-      "sha256": "7552ea4b234b8bc5ddb49a2244270cc639cf14851233f480ab088bb87f93ab25"
+      "path": "mods/enderscape-neoforge-1.0.9+mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/enderscape-neoforge-1.0.9%2Bmc1.21.1.jar",
+      "sha256": "1caf18aa7b8385ac83d4d700f7d48cc1c3aeed321550a7204cb80a1493c1809a"
     },
     {
-      "path": "mods/VisualMod-1.3.0.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/VisualMod-1.3.0.jar",
-      "sha256": "2b9a7038a2d7903911abbd5bc8d998b9e92094b1a5af5beb434dc36bfbb4966f"
+      "path": "mods/entity_model_features-3.3.16-1.21-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/entity_model_features-3.3.16-1.21-neoforge.jar",
+      "sha256": "6659abb43eb0ffd48c94768844330aa64e0e5794f8d4253db62a9f9bede08156"
     },
     {
-      "path": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
-      "sha256": "3e8211e02681f8bc17e1a066b3fcffddfa969cff03f48a5400016f587ba5f8f2"
+      "path": "mods/entity_texture_features-7.2.9-1.21-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/entity_texture_features-7.2.9-1.21-neoforge.jar",
+      "sha256": "d213305d24fe54359a2db913d2abb0fa57c55f5a3a9b25b6173ed3717ac777d6"
     },
     {
-      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
-      "sha256": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1"
+      "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "sha256": "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4"
     },
     {
-      "path": "mods/zoomify-2.15.2+1.21.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/zoomify-2.15.2%2B1.21.1.jar",
-      "sha256": "6c317987df28922e227ab3ac4e39090460d99b965bcb9c8da8f9a4493b705d00"
+      "path": "mods/ferritecore-7.0.3-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/ferritecore-7.0.3-neoforge.jar",
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
+    },
+    {
+      "path": "mods/friendsandfoes-neoforge-5.0.7+mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/friendsandfoes-neoforge-5.0.7%2Bmc1.21.1.jar",
+      "sha256": "1924ccc21efaf78afbb60ec7ae9edc6d96957e7446f8d9960ee1be81ba19c8ad"
+    },
+    {
+      "path": "mods/ftb-library-neoforge-2101.1.41.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/ftb-library-neoforge-2101.1.41.jar",
+      "sha256": "c77728d73d363f50736c0e1ef071fd32f9743883e9352684737f352fcc042a7a"
+    },
+    {
+      "path": "mods/ftb-quests-neoforge-2101.1.41.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/ftb-quests-neoforge-2101.1.41.jar",
+      "sha256": "40f4f1de3e8006efeeaf56af68b03dc73ba41dcbcddada899126f7935c7b7239"
+    },
+    {
+      "path": "mods/ftb-teams-neoforge-2101.1.12.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/ftb-teams-neoforge-2101.1.12.jar",
+      "sha256": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2"
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee"
+    },
+    {
+      "path": "mods/handcrafted-neoforge-1.21.1-4.0.3.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/handcrafted-neoforge-1.21.1-4.0.3.jar",
+      "sha256": "6f2a776fb28ed07d370899814e5e711fbeebe31396097d78a3b550439b364948"
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
+    },
+    {
+      "path": "mods/irons_lib-1.21.1-2.4.0.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/irons_lib-1.21.1-2.4.0.jar",
+      "sha256": "bb283384114f1f872b982b2abceed073e69eb345451af2b14a966a532662a3cd"
+    },
+    {
+      "path": "mods/irons_spellbooks-1.21.1-3.16.4.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/irons_spellbooks-1.21.1-3.16.4.jar",
+      "sha256": "c4db1ace9dc8b7440e53186c1f481d967af23a936abbcca372f6317cd354f9fd"
+    },
+    {
+      "path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "sha256": "2f772b6be0efbd7894fb5414a285261c7af301df6ea94596720053ef4722c7bf"
+    },
+    {
+      "path": "mods/lionfishapi-3.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/lionfishapi-3.1.jar",
+      "sha256": "aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6"
+    },
+    {
+      "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+      "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757"
+    },
+    {
+      "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/lithostitched-1.8.1-neoforge-21.1.jar",
+      "sha256": "e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca"
+    },
+    {
+      "path": "mods/mielon.s-the-sift-2.0.6-mc1.21.1-neo.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/mielon.s-the-sift-2.0.6-mc1.21.1-neo.jar",
+      "sha256": "10fec8260e1ac51fed4cedf7be7b9f22f2e766db80589a3d381d266ab798a4c1"
+    },
+    {
+      "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+      "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a"
+    },
+    {
+      "path": "mods/moonlight-1.21.1-3.9.4-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/moonlight-1.21.1-3.9.4-neoforge.jar",
+      "sha256": "43f3c381bc5f2bcebc7a486cd3d1284b67dbd2a86b89b3a4e766a0abf976d951"
+    },
+    {
+      "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/naturalist-2.0.7-neoforge-1.21.1.jar",
+      "sha256": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a"
+    },
+    {
+      "path": "mods/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+      "sha256": "6fc7541451bb539d89eccc0cc33422182ab7955863af743230744293be73b738"
+    },
+    {
+      "path": "mods/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
+      "sha256": "55891dca028337ede5ac540aff8362ecf946c3e00ca39818485eed7636298f96"
+    },
+    {
+      "path": "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
+      "sha256": "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256"
+    },
+    {
+      "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+      "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92"
+    },
+    {
+      "path": "mods/punchy-3.2c-neoforge-1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/punchy-3.2c-neoforge-1.21.1.jar",
+      "sha256": "e2257ab2440117360a520cb7dd76cf7f697950b557562591b971d87c91d2f544"
+    },
+    {
+      "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "sha256": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4"
+    },
+    {
+      "path": "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261"
+    },
+    {
+      "path": "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
+      "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
+    },
+    {
+      "path": "mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+      "sha256": "ba10444a9ad39e84976b731a1048ee97ab16f378a1a0e71f4a3f3f817f774bd8"
+    },
+    {
+      "path": "mods/sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/sodium-extra-neoforge-0.9.7%2Bmc1.21.1.jar",
+      "sha256": "87813933edd3779fbce43784e855f464586ae876d3984290a106eb11dbdf41b8"
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.15+mc1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
+      "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a"
+    },
+    {
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.26.2281.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/sophisticatedbackpacks-1.21.1-3.26.26.2281.jar",
+      "sha256": "e55097e5829a3a5829becf08cdab4d1dceceea82aee1cf8f5fef1f36c13029e9"
+    },
+    {
+      "path": "mods/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+      "sha256": "cdaa3d6e62ed490c3ae8ec517cb4f1cd194d2d5b2bdb0e1cfc9c7ae69a027688"
+    },
+    {
+      "path": "mods/sophisticatedstorage-1.21.1-1.6.27.2261.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/sophisticatedstorage-1.21.1-1.6.27.2261.jar",
+      "sha256": "031c12738337da967d477d224cef54058f88d7c037a3c7890045652886b660a7"
+    },
+    {
+      "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "sha256": "b3c3e6b55b0783eb3f7adeabdc87c44454bf86b849fb9c0e2062952702c86b14"
+    },
+    {
+      "path": "mods/spark-1.10.124-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/spark-1.10.124-neoforge.jar",
+      "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db"
+    },
+    {
+      "path": "mods/supplementaries-1.21.1-4.1.6-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/supplementaries-1.21.1-4.1.6-neoforge.jar",
+      "sha256": "8b6072a4861e17107d05cf222798a29b14d3651b8ec123471005b490d01f6d7b"
+    },
+    {
+      "path": "mods/tectonic-3.0.28-neoforge-21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/tectonic-3.0.28-neoforge-21.1.jar",
+      "sha256": "cf188c70e7dd94f6e3a81cef9fe99f1151f13217809f7576aaedb0c3e6547ae1"
+    },
+    {
+      "path": "mods/tf_dnv-neoforge-2.0.3.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/tf_dnv-neoforge-2.0.3.jar",
+      "sha256": "3c403356b1efa7640426039c6fb03e0468c78191accccd62d7d9d778eab45083"
+    },
+    {
+      "path": "mods/toms_storage-1.21-2.4.2.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/toms_storage-1.21-2.4.2.jar",
+      "sha256": "a703e28391b914298223a515238c8729007606f2f967a83b65b8d5cb39e0789d"
+    },
+    {
+      "path": "mods/trimmed-neo-1.21-3.0.0.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/trimmed-neo-1.21-3.0.0.jar",
+      "sha256": "06ad8575ab8bb3eb367a57bd6c9253eb466ffc7f5f23bd31a2c0312f48ad883f"
+    },
+    {
+      "path": "mods/twilightforest-1.21.1-4.7.3196-universal.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/twilightforest-1.21.1-4.7.3196-universal.jar",
+      "sha256": "371b5eace851f487eeb9138d9547253e048bc8c0fad7e6ce5708d26ba8d0bcb5"
+    },
+    {
+      "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "sha256": "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac"
+    },
+    {
+      "path": "mods/waystones-neoforge-1.21.1-21.1.48.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/waystones-neoforge-1.21.1-21.1.48.jar",
+      "sha256": "55d35d06bc273a97324c0a24728d199dc9e42f43c57f62d3ec61969eb09bae06"
+    },
+    {
+      "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "sha256": "d3398221b2262abfe2d394b588122e5b3fd2e4d8c4bf66a5fd357352fcf51b2e"
+    },
+    {
+      "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+      "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
     }
   ]
 }
