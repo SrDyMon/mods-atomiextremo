@@ -117,6 +117,11 @@
       "sha256": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56"
     },
     {
+      "path": "mods/1.21.1..SecurityCraft.v1.10.2.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/1.21.1..SecurityCraft.v1.10.2.1.jar",
+      "sha256": "75ac9e73c60caf58df7069f167dbacc00a640e1418207dff654f56a5fdb5f229"
+    },
+    {
       "path": "mods/aether-1.21.1-1.5.10-neoforge.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/aether-1.21.1-1.5.10-neoforge.jar",
       "sha256": "a999a9265eb550a46a0f8eedfee7c3c75371d7f6cf34b7c09ff800e48633e9f8"
@@ -287,6 +292,16 @@
       "sha256": "6f2a776fb28ed07d370899814e5e711fbeebe31396097d78a3b550439b364948"
     },
     {
+      "path": "mods/iceandfire-neoforge-2.1.13-beta.17-1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/iceandfire-neoforge-2.1.13-beta.17-1.21.1.jar",
+      "sha256": "068676da759d151c294adebb3ae5131cf8e3f0da59f98013081033e4dc5d463d"
+    },
+    {
+      "path": "mods/iceandfire_create-1.21.1-Neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/iceandfire_create-1.21.1-Neoforge.jar",
+      "sha256": "101124de07978f7a347482f17c5ca69567ac5cc82f1f312f0f22ffdfb3d5cae5"
+    },
+    {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
       "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
@@ -325,6 +340,11 @@
       "path": "mods/mielon.s-the-sift-2.0.6-mc1.21.1-neo.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/mielon.s-the-sift-2.0.6-mc1.21.1-neo.jar",
       "sha256": "10fec8260e1ac51fed4cedf7be7b9f22f2e766db80589a3d381d266ab798a4c1"
+    },
+    {
+      "path": "mods/minephone-1.1.0.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/minephone-1.1.0.jar",
+      "sha256": "80b89fdc98a285cf6dd14089ae29f54b0bd51c07fe16934aec4b363e973f680b"
     },
     {
       "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
@@ -440,6 +460,11 @@
       "path": "mods/tf_dnv-neoforge-2.0.3.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/tf_dnv-neoforge-2.0.3.jar",
       "sha256": "3c403356b1efa7640426039c6fb03e0468c78191accccd62d7d9d778eab45083"
+    },
+    {
+      "path": "mods/tombstone-neoforge-1.21.1-9.5.6.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/tombstone-neoforge-1.21.1-9.5.6.jar",
+      "sha256": "520e2a3cb5fb8001da20a23aaf39a7fd8fd937af962c2b43c55460099e30b23b"
     },
     {
       "path": "mods/toms_storage-1.21-2.4.2.jar",
