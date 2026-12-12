@@ -2,6 +2,11 @@
   "minecraft": "1.21.1",
   "files": [
     {
+      "path": "mods/1.21.1..SecurityCraft.v1.10.2.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/1.21.1..SecurityCraft.v1.10.2.1.jar",
+      "sha256": "75ac9e73c60caf58df7069f167dbacc00a640e1418207dff654f56a5fdb5f229"
+    },
+    {
       "path": "mods/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
       "sha256": "b15a36e5849e33516c422102903625667dea6f7f13713a674b6cee3bbb69c725"
@@ -92,6 +97,11 @@
       "sha256": "1699b7e1767b6b41a1e7a40241c67de0d82432d3052a70e8d8f3ee3d3f9568fa"
     },
     {
+      "path": "mods/Rampart-neoforge-1.1.0+1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/Rampart-neoforge-1.1.0%2B1.21.1.jar",
+      "sha256": "63658568c558eea32980ea9f746a68ce4161446335ccc5b79f0e97eae9760d77"
+    },
+    {
       "path": "mods/TF_Lost_Blocks-1.21.1-1.5.0.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/TF_Lost_Blocks-1.21.1-1.5.0.jar",
       "sha256": "5979798eca9fcac09290b2c2eb92ea779f876416877069a967a469d77d40d920"
@@ -115,11 +125,6 @@
       "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
       "sha256": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56"
-    },
-    {
-      "path": "mods/1.21.1..SecurityCraft.v1.10.2.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/1.21.1..SecurityCraft.v1.10.2.1.jar",
-      "sha256": "75ac9e73c60caf58df7069f167dbacc00a640e1418207dff654f56a5fdb5f229"
     },
     {
       "path": "mods/aether-1.21.1-1.5.10-neoforge.jar",
