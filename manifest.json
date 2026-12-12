@@ -2,8 +2,8 @@
   "minecraft": "1.21.1",
   "files": [
     {
-      "path": "mods/1.21.1..SecurityCraft.v1.10.2.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/1.21.1..SecurityCraft.v1.10.2.1.jar",
+      "path": "mods/1.21.1.SecurityCraft.v1.10.2.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/1.21.1.SecurityCraft.v1.10.2.1.jar",
       "sha256": "75ac9e73c60caf58df7069f167dbacc00a640e1418207dff654f56a5fdb5f229"
     },
     {
