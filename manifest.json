@@ -2,8 +2,8 @@
   "minecraft": "1.21.1",
   "files": [
     {
-      "path": "mods/1.21.1.SecurityCraft.v1.10.2.1.jar",
-      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/1.21.1.SecurityCraft.v1.10.2.1.jar",
+      "path": "mods/1.21.1..SecurityCraft.v1.10.2.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/1.21.1..SecurityCraft.v1.10.2.1.jar",
       "sha256": "75ac9e73c60caf58df7069f167dbacc00a640e1418207dff654f56a5fdb5f229"
     },
     {
@@ -349,7 +349,7 @@
     {
       "path": "mods/minephone-1.1.0.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/minephone-1.1.0.jar",
-      "sha256": "80b89fdc98a285cf6dd14089ae29f54b0bd51c07fe16934aec4b363e973f680b"
+      "sha256": "7f199a2d6ce7d4c32c66360ee0f90995eacb94e2fd50d94bb87fd3c4ad0bd748"
     },
     {
       "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
