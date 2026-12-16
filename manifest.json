@@ -142,6 +142,11 @@
       "sha256": "24cb2ec429f830428fb7d133c6240605431d3ea6dfa0a0e5dc513a0f52b22092"
     },
     {
+      "path": "mods/atmospherics-2.6.9-mc-1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/atmospherics-2.6.9-mc-1.21.1.jar",
+      "sha256": "03da4986bac5d61876fdc03818d3bf6aca2f89d5528866481916f2646dc0585b"
+    },
+    {
       "path": "mods/atominiui-1.0.0.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/atominiui-1.0.0.jar",
       "sha256": "41d9a1a2467481ec82285fcda7d841f7018b8a33a7e2d24e9e09d158bf7dbfa3"
@@ -170,6 +175,16 @@
       "path": "mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
       "sha256": "d4f9576b6593db9486a89d35c1d84c31ee89141d99dbae2aa470350ab53c4e09"
+    },
+    {
+      "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/chat_heads-0.15.7-neoforge-1.21.jar",
+      "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391"
+    },
+    {
+      "path": "mods/cloth-config-15.0.166-neoforge.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/cloth-config-15.0.166-neoforge.jar",
+      "sha256": "a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f"
     },
     {
       "path": "mods/comforts-neoforge-9.0.5+1.21.1.jar",
@@ -227,6 +242,11 @@
       "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b"
     },
     {
+      "path": "mods/cyclopscore-1.21.1-neoforge-1.30.4.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/cyclopscore-1.21.1-neoforge-1.30.4.jar",
+      "sha256": "5fd216b0f01aa10c2c06848856a2a66c9201946f5ad419f3966954cf8b1f8725"
+    },
+    {
       "path": "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
       "sha256": "eee3f51222b0bcc714def002ff089ac9e131d3cae4575b542fd0a7dd101fe0af"
@@ -260,6 +280,11 @@
       "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
       "sha256": "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4"
+    },
+    {
+      "path": "mods/evilcraft-1.21.1-neoforge-1.2.103.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/evilcraft-1.21.1-neoforge-1.2.103.jar",
+      "sha256": "c2e58c69e0f4cec00d792d01653bc4932b03eee9d6f4330c4e8d408e6a4d3028"
     },
     {
       "path": "mods/ferritecore-7.0.3-neoforge.jar",
@@ -307,6 +332,11 @@
       "sha256": "101124de07978f7a347482f17c5ca69567ac5cc82f1f312f0f22ffdfb3d5cae5"
     },
     {
+      "path": "mods/immersivehotbar-1.3.0-neoforge-1.21-1.21.1.jar",
+      "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/immersivehotbar-1.3.0-neoforge-1.21-1.21.1.jar",
+      "sha256": "dcae589954c1d0924c33c630716a0655b83e0ae213c8e7971a4e66b080f3134e"
+    },
+    {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
       "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
@@ -349,7 +379,7 @@
     {
       "path": "mods/minephone-1.1.0.jar",
       "url": "https://github.com/SrDyMon/mods-atomiextremo/releases/download/Mods/minephone-1.1.0.jar",
-      "sha256": "ceba90fb480f763766c6604597d18daf62206178ef234f56e08186202db58e2c"
+      "sha256": "2649fff22e8c2511d8dec875b0886aea45b0a886f01773b7e8441cb2b650aba1"
     },
     {
       "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
